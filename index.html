@@ -1,0 +1,545 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>Graines d’or</title>
+<link rel="icon" type="image/png" sizes="192x192" href="data:image/png;base64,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">
+<link rel="apple-touch-icon" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAMAAAADACAYAAABS3GwHAAAGFklEQVR4nO3dO24kVRQG4GqLYCCYZBKLCEQyILEIEosBB0SsgCU4JiCFJbACIoLhIRIWgTQ4QRAhJ0jIAWOJYAhM9/T0s6rrvqrO90W21M/y+e+5dW+7etE14sHD8xe1XwPl3N3eLGq/hq7rumovQsGzrlYgij6poqePkmHI/kSKnjFyhyHbgyt8UsoVhOQPqvDJKXUQzlI+mOInt9Q1liRNCp8aUnSD0R1A8VNLitobFQDFT21ja/CkFqLwadEpU6LBHUDx06pTanNQABQ/rRtao70DoPiZiiG1mnQfAKamVwCM/kxN35o9GgDFz1T1qd2DAVD8TN2xGnYOQGh7A2D0Zy4O1fLOACh+5mZfTZsCEdpWAIz+zNWu2tYBCO2VABj9mbvNGtcBCO212i8gsr9+eG/186Mnzyq+krhWHcD0p6z14t/1O/ms17opUAX7il0IyhOAwo4VuRCUddZ1pj/Es6x5HYDQBKCgvtMb06ByBIDQzsz/ierBw/MXOgChCQChCQChCQCh+TBcRpvLmY+ePOu1xLnrdj4sl8fCKlB6OdfxBSEtU6DEcm9i2SRLSwAITQASKjU66wLpCAChWQWq6Lc//lz9/M5bb1Z8JXHpAIQmAAkNWaLcvO2Y+3I6ASA0AUisz+i87zZj7stpBCCxPkuUY64KYQk0LQEgNJ8FSmjo6DxmGdRUKA0dgNAEgNAEgNAEICEbYdMjAIQmAInZCJsWAUjMRti0CACh2QhLyEbY9OgAhCYAhCYAhCYACdkImx4BIDQBSMxG2LQIQGI2wqZFAAjNRlhCNsKmRwcgNAEgNAEgNAFIyEbY9AgAoQlAYjbCpkUAErMRNi32AQZ4fn119Db//P59r8d64+2Pul9+/nr1+/sffDbovse8/virXo8VnQD0lLL4l8ZshAlBGqZAhCYAPfQZ/Vs01dddkgAcMfUimvrrz00AEuozL9932zH35XQCcMBcRs+5vI8cBCCxPqPzvtuMuS+n8UXZe4wZNZdFurksOqTAT7nvIc+vryyL7iAAO6SaMowp2hwjvRBsMwUiNAHYMPcTxrm/v6EEYE2U4ojyPvsQAELzYbj/fXF5U/w5P/z48ernH7+7Lv78nz89L/6crbEKtObyonBB/Pt3ted++lP5wLfIFIjQBIDQTIG6+/n/5hTk3U+/rfNiMvr1m09WP9+/35vw5wE6AKHpAHusj5bMlw5AaAJAaAJAaOEDsGsFKIrLi/MqO+AtCR8AYhMAQhMAQhMAQhMAQgsdgMgrQNwLHQAshQoAoQkAoQkAoQkAoTX3/wAlr1nz5ZXr4yyVPO4tXZ6xqQ5Quvgtgd67vDgvOhi0dGGupgIApTUTgJZGBfJr5e/dRABaORiU1cLfvYkAQC3VA9DCKEA9tf/+1QNQgxWgbaVXglpRNQC1008batZBtQAoftbVqofmdoJLcXlwuq7SF2REGP1zbPc7bukVnwJF+CN2Xfr36bjlEXIVCJaKToEi/utdiuvvO275FD8JjrT+nvJE23HLwxSI0ASA0IqdA0T8Hq6uu2/nY+azjlteOgChVd0J9j1cp3Hc0tEBCE0ACE0ACK1IACJfhXnMxWcdt/wbYjoAoQkAoQkAoQkAoQkAoWUPQOSVjDEctzJ0gAKifw/XqUocNwEgNAEgNAEgNAEgNAEgtKwBsJT30pAVDcftpdwrQToAoQkAoQkAoQkAoQkAoWULgJWMbX1WNBy3bTlXgs7ubm8WWR4ZGnd3e7MwBSK0rFeG8z1cp3Hcyll0XdfV+J4wqG01BXIeQDTLmncOQGgCQGirAJgGEcV6resAhCYAhPZKAEyDmLvNGtcBCG0rALoAc7WrtnUAQtsZAF2AudlX03s7gBAwF4dq2RSI0A4GQBdg6o7V8NEOIARMVZ/a7TUFEgKmpm/NOgcgtN4B0AWYiiG1OqgDCAGtG1qjg6dAQkCrTqnNUcXsn+lpwZhBedRJsG5AbWNrcPQqkBBQS4raS1q8pkSUkHLQTboPoBuQW+oay1awugEp5Rpcs4/YgsAYuWcVRacswkAfJafS1ebswsC6WuePzZy0CkQsrSyY/Aco3zLpLkT+zgAAAABJRU5ErkJggg==">
+<meta name="theme-color" content="#05080d">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="claude:search" content="Prototype d’une application privée de suivi des marchés financiers appelée Graines d’or. Écran d’accueil sombre avec actualités, carte du monde colorée, six graphiques en bougies japonaises (BUY, SELL, RANGE), synthèse des marchés en pourcentage et jauge de sentiment. Données simulées.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="dark">
+<style>
+:root{--bg:#05080d;--panel:#0d141d;--line:#1f2c3b;--tx:#e8eef5;--mut:#8ea0b3;--gr:#2fd16a;--rd:#ff4b4b;--or:#ff9f1c;--gold:#f5b81c;--pale:#f3e6a0;--sea:#0b3a66;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px)}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*,*:before,*:after{box-sizing:inherit}
+body{margin:0;background:var(--bg);color:var(--tx);font:14px/1.35 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;padding-bottom:calc(60px + env(safe-area-inset-bottom,0px))}
+.app{display:grid;grid-template-rows:auto 1fr;grid-template-columns:minmax(230px,310px) 1fr;gap:10px;padding:10px;min-height:calc(100dvh - 60px - env(safe-area-inset-bottom,0px) - env(safe-area-inset-top,0px))}
+.col{display:flex;flex-direction:column;gap:10px;min-width:0}
+.box{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:10px}
+.brand{display:flex;align-items:center;gap:8px;flex-wrap:wrap;grid-column:1/-1}
+.wheat{font-size:15px;letter-spacing:-3px;white-space:nowrap}
+.name{font-size:26px;font-weight:800;font-family:Georgia,"Times New Roman",serif}
+.name .a{color:var(--pale)}.name .b{color:var(--gold)}
+.bars{width:46px;height:30px}
+h2{font-size:13px;margin:0 0 6px;color:var(--mut);font-weight:600}
+.news{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:7px}
+.news li{padding-left:9px;border-left:3px solid var(--line)}
+.news li.hot{border-color:var(--rd);color:#ffb3b3}
+.mk{width:100%;border-collapse:collapse}
+.mk td{padding:3px 0;border-bottom:1px solid var(--line)}
+.mk td:last-child{text-align:right;font-variant-numeric:tabular-nums;font-weight:700}
+.up{color:var(--gr)}.dn{color:var(--rd)}.zero{color:#fff}
+.vol{display:flex;gap:10px;margin-top:8px;font-size:12px;color:var(--mut)}
+.vol b{font-weight:700}
+.gauge{height:12px;border-radius:6px;overflow:hidden;display:flex;background:var(--rd);margin:6px 0 4px}
+.gauge i{display:block;width:80%;background:var(--gr)}
+.gl{display:flex;justify-content:space-between;font-weight:700}
+.top{display:grid;grid-template-columns:1fr;position:relative;height:230px;padding:0;overflow:hidden;background:#000}
+.map{width:100%;height:100%;display:block}
+.planet{position:absolute;top:8px;right:8px;width:84px;height:84px;border-radius:50%;background:#000;box-shadow:0 0 18px 3px rgba(80,160,255,.35)}
+.planet canvas{width:100%;height:100%;display:block;border-radius:50%}.planet svg{display:none}
+.planet .rot{animation:rot 18s linear infinite}
+@keyframes rot{to{transform:translateX(-60px)}}
+.charts{flex:1;display:grid;grid-template-columns:repeat(3,1fr);grid-template-rows:repeat(2,minmax(150px,1fr));gap:10px}
+.ch{display:flex;flex-direction:column;padding:8px;min-width:0}
+.ch .lb{font-size:12px;color:var(--mut)}
+.ch .cv{flex:1;min-height:100px;position:relative}
+.ch canvas{position:absolute;inset:0;width:100%;height:100%}
+.sig{text-align:center;font-weight:800;letter-spacing:.5px}
+.BUY{color:var(--gr)}.SELL{color:var(--rd)}.RANGE{color:var(--or)}
+.note{font-size:11px;color:var(--mut)}
+nav{position:fixed;left:0;right:0;bottom:0;display:flex;background:#0a1018;border-top:1px solid var(--line);padding:6px 0 calc(6px + env(safe-area-inset-bottom,0px))}
+nav a{flex:1;text-align:center;color:var(--mut);font-size:11px;text-decoration:none;padding:2px 0}
+nav a span{display:block;font-size:18px;line-height:1.1}
+nav a.on{color:var(--gold)}
+@media(max-width:760px){.app{grid-template-columns:1fr}.charts{grid-template-columns:repeat(2,1fr)}.top{order:-1}.col.l{order:2}}
+@media(prefers-reduced-motion:reduce){.planet .rot{animation:none}}
+.map rect{fill:url(#sea)}
+.map polygon[fill="#2fa85a"],.map polygon[fill="#2fd16a"]{fill:#4f7a48}
+.map polygon[fill="#ff9f1c"]{fill:#c77a2a}
+.map polygon[fill="#ff4b4b"]{fill:#b8403a}
+.map polygon[fill="#4a5a63"]{fill:#9aa7ae}
+.sheaf{width:30px;height:34px}
+.ag{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:6px;font-size:13px}
+.ag li{padding-left:9px;border-left:3px solid var(--line)}
+.ag li.hot{border-color:var(--rd)}
+.ag b{font-variant-numeric:tabular-nums}
+.ag .dy{color:var(--mut);font-size:12px}
+.ag em{display:block;font-style:normal;color:var(--or);font-size:12px}
+.vl{font-weight:700}
+.vb{position:relative;height:10px;border-radius:5px;background:linear-gradient(90deg,#2fd16a 0,#2fd16a 28%,#ff9f1c 45%,#ff4b4b 70%,#ff4b4b);margin:10px 0}
+.vb i{position:absolute;top:-4px;left:10%;width:4px;height:18px;background:#fff;border-radius:2px;transform:translateX(-50%)}
+.vc{display:flex;gap:8px;align-items:center;font-size:12px;color:var(--mut);flex-wrap:wrap}
+.vc button,.vc select{background:#0a1018;color:var(--tx);border:1px solid var(--line);border-radius:6px;padding:4px 8px;font:inherit}
+.va{margin-left:auto;background:var(--rd);color:#fff;font-weight:800;padding:5px 10px;border-radius:8px;animation:bl 1s steps(2) infinite}
+.va[hidden]{display:none}
+@keyframes bl{50%{opacity:.35}}
+@media(prefers-reduced-motion:reduce){.va{animation:none}}
+.map{transform:perspective(800px) rotateX(32deg) scale(1.25,1.05);transform-origin:50% 60%;filter:drop-shadow(0 1px 0 #0b2a45) drop-shadow(0 2px 0 #0b2a45) drop-shadow(0 3px 0 #0a2238) drop-shadow(0 10px 10px rgba(0,0,0,.7)) drop-shadow(0 0 8px rgba(60,160,255,.35))}
+.map g[filter] polygon{stroke:#8fd0ff;stroke-opacity:.45;stroke-width:.3}
+.ear{width:34px;height:56px}
+.brand .bars{width:66px;height:42px}
+.vg{height:9px;border-radius:5px;background:var(--rd);overflow:hidden;margin-top:6px;display:flex}
+.vg i{display:block;width:50%;background:var(--gr);transition:width .6s}
+.vn{display:flex;justify-content:space-between;font-size:11px;color:var(--mut)}
+.hrs{position:absolute;left:8px;bottom:8px;z-index:2;font-size:11px;line-height:1.5;background:rgba(5,8,13,.75);border:1px solid var(--line);border-radius:8px;padding:5px 8px}
+.hrs .o{color:var(--gr)}.hrs .c{color:var(--mut)}
+.top{grid-template-columns:1fr 170px;grid-template-rows:auto 1fr;gap:10px;height:250px;background:none;border:0;overflow:visible}
+.map{grid-column:1;grid-row:1/3;transform:none;filter:none;border-radius:10px;border:1px solid var(--line);background:linear-gradient(#10326e,#081a3b)}
+.map rect{fill:none}
+.map g[filter]{filter:none}
+.map polygon[fill="#2fa85a"],.map polygon[fill="#2fd16a"]{fill:#2eb9a6}
+.map polygon[fill="#ff9f1c"]{fill:#e2b248}
+.map polygon[fill="#ff4b4b"]{fill:#e0524f}
+.map polygon[fill="#4a5a63"]{fill:#7f95a3}
+.map g[filter] polygon{stroke:#0b2250;stroke-opacity:.9;stroke-width:.35}
+.map text{font-weight:700;stroke:#06142e;stroke-width:.8px}
+.planet{position:static;grid-column:2;grid-row:1;width:150px;height:150px;margin:0 auto;box-shadow:none;background:none}
+.planet canvas{filter:drop-shadow(0 0 10px rgba(70,150,255,.5))}
+.hrs{position:static;grid-column:2;grid-row:2;align-self:start}
+.app[hidden],#reglages[hidden]{display:none}
+.rg{padding:10px;display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:10px}
+.rg label{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:5px 0;font-size:13px}
+.rg label:has(input){justify-content:flex-start}
+.rg select{background:#0a1018;color:var(--tx);border:1px solid var(--line);border-radius:6px;padding:4px 8px;font:inherit}
+@media(max-width:760px){.top{grid-template-columns:1fr 128px;height:210px}.planet{width:112px;height:112px}}
+.top{flex:none;overflow:hidden;grid-template-columns:minmax(0,1fr) 170px;grid-template-rows:150px 1fr}
+.map{min-width:0;min-height:0;max-height:250px}
+.hrs{background:none;border:0;padding:0;font-size:10px;line-height:1.4;color:var(--mut);text-align:center;align-self:start}
+@media(max-width:760px){.top{grid-template-columns:minmax(0,1fr) 128px;grid-template-rows:112px 1fr}}
+.brand{padding:4px 10px;gap:6px}
+.name{font-size:19px}
+.brand .ear{width:20px;height:34px}
+.brand .bars{width:44px;height:28px}
+#bx-vix,#bx-sen{display:flex;align-items:center;gap:8px;padding:4px 10px;margin-left:6px}
+#bx-vix h2,#bx-sen h2{margin:0;font-size:11px;white-space:nowrap}
+#bx-vix .vl{font-size:12px;white-space:nowrap}
+#bx-vix .vb{width:84px;margin:0 2px}
+#bx-sen .gauge{width:84px;margin:0}
+#bx-sen .gl{gap:8px;font-size:11px;white-space:nowrap}
+.bp{background:#0a1018;color:var(--gold);border:1px solid var(--line);border-radius:8px;padding:5px 10px;font:inherit;font-size:12px;cursor:pointer}
+.pl p{margin:4px 0;font-size:13px}
+.gg{display:flex;flex-direction:column;gap:3px}
+.gr{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.gg .vol{margin:0;gap:14px;font-size:11px}
+#bx-vix,#bx-sen{margin-left:0}
+</style>
+</head>
+<body>
+<div class="app">
+ <div class="box brand">
+   <svg class="sheaf" viewBox="0 0 36 40" role="img" aria-label="Gerbe de blé"><g stroke="#d9a31a" stroke-width="1.2" fill="none" stroke-linecap="round"><path d="M18 36V8M18 36L9 11M18 36L27 11M18 36L4 17M18 36L32 17M18 36L12 12M18 36L24 12"/></g><g fill="#f5c542"><ellipse cx="18" cy="6" rx="2" ry="4.5"/><ellipse cx="9" cy="9" rx="2" ry="4.2" transform="rotate(-22 9 9)"/><ellipse cx="27" cy="9" rx="2" ry="4.2" transform="rotate(22 27 9)"/><ellipse cx="4" cy="15" rx="1.8" ry="4" transform="rotate(-40 4 15)"/><ellipse cx="32" cy="15" rx="1.8" ry="4" transform="rotate(40 32 15)"/><ellipse cx="12" cy="10" rx="1.8" ry="4" transform="rotate(-10 12 10)"/><ellipse cx="24" cy="10" rx="1.8" ry="4" transform="rotate(10 24 10)"/></g><rect x="11" y="26" width="14" height="3.5" rx="1.5" fill="#8a5a1a"/></svg>
+   <span class="name"><span class="a">Graines</span> <span class="b">d’or</span></span>
+   <svg class="bars" viewBox="0 0 46 30" aria-hidden="true"><defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffe27a"/><stop offset="1" stop-color="#c98a0a"/></linearGradient></defs>
+    <polygon points="3,28 21,28 18,17 6,17" fill="url(#g)"/><polygon points="25,28 43,28 40,17 28,17" fill="url(#g)"/><polygon points="13,16 31,16 28,5 16,5" fill="url(#g)" stroke="#8a5a00" stroke-width=".5"/></svg>
+ <span id="va" class="va" hidden></span>
+ </div>
+ <div class="col l">
+  <div class="box"><h2>Actualités (exemples simulés)</h2>
+   <ul class="news">
+    <li class="hot">Trump : annonce sur les droits de douane, les marchés réagissent</li>
+    <li class="hot">Fed : discours du président ce soir</li>
+    <li>Inflation américaine : CPI attendu jeudi</li>
+    <li>France : débats budgétaires à l’Assemblée</li>
+    <li>Pétrole : stocks américains en baisse</li>
+   </ul></div>
+  <div class="box"><h2>Agenda économique (exemples simulés)</h2><ul class="ag" id="ag"></ul></div>
+  <div class="box"><h2>Marchés – Synthèse %</h2>
+   <table class="mk" id="mk"></table>
+   <div class="vol"><span>Volume US : <b class="up">acheteur</b></span><span>Europe : <b class="dn">vendeur</b></span></div>
+  </div>
+  <div class="box" id="bx-vix"><h2>VIX</h2><div class="vl" id="vv"></div><div class="vb"><i id="vm"></i></div><div class="vc"><label>Alerte dès <select id="vs"><option>20</option><option selected>25</option><option>30</option></select></label><button id="vt" type="button">Simuler une hausse</button></div></div>
+  <div class="box" id="bx-sen"><h2 title="Sentiment du marché">Sentiment</h2>
+   <div class="gauge"><i></i></div>
+   <div class="gl"><span class="up">Achat 80 %</span><span class="dn">Vente 20 %</span></div>
+  </div>
+ </div>
+ <div class="col">
+  <div class="box top">
+   <svg class="map" viewBox="0 0 200 100" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Carte du monde colorée selon l’actualité">
+    <rect width="200" height="100" fill="#0b3a66"/>
+    <defs><linearGradient id="sea" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0e4a82"/><stop offset="1" stop-color="#072847"/></linearGradient><filter id="terr" x="0" y="0" width="100%" height="100%" color-interpolation-filters="sRGB"><feTurbulence type="fractalNoise" baseFrequency=".35" numOctaves="4" seed="3" result="n"/><feDiffuseLighting in="n" surfaceScale="3" diffuseConstant="1.1" lighting-color="#fff" result="l"><feDistantLight azimuth="225" elevation="55"/></feDiffuseLighting><feComposite in="SourceGraphic" in2="l" operator="arithmetic" k1="1.15" k2="0" k3="0" k4="0" result="m"/><feComposite in="m" in2="SourceAlpha" operator="in"/></filter></defs>
+    <path d="M0 14.3H200M0 28.6H200M0 42.9H200M0 57.2H200M0 71.5H200M0 85.8H200M20 0V100M40 0V100M60 0V100M80 0V100M100 0V100M120 0V100M140 0V100M160 0V100M180 0V100" stroke="#4a8fd0" stroke-opacity=".18" stroke-width=".2" fill="none"/>
+    <g filter="url(#terr)" stroke="#0a1620" stroke-width=".35" stroke-linejoin="round">
+     <polygon fill="#4a5a63" points="71,11 78,11 88,7 89,3 78,1 68,3 67,7"/>
+     <polygon fill="#2fa85a" points="7,10 13,6 22,7 29,7 36,9 47,9 53,7 54,11 49,14 48,16 54,18 56,20 57,16 61,14 66,16 69,20 63,25 61,27 58,30 58,32 55,35 56,39 54,36 51,36 46,38 46,41 49,44 51,42 52,46 54,50 57,51 53,50 49,46 42,43 39,40 37,35 35,34 33,32 31,29 31,24 28,19 24,16 18,14 12,16 8,14"/>
+     <polygon fill="#ff9f1c" points="31,23 47,22 54,24 63,24 61,27 58,31 55,35 56,39 50,36 46,38 41,35 35,34 31,29"/>
+     <polygon fill="#2fa85a" points="57,51 60,49 66,50 71,54 72,57 81,61 78,67 77,73 73,76 70,82 68,84 64,87 62,93 60,96 58,91 59,84 61,79 61,70 58,67 55,61 56,55"/>
+     <polygon fill="#2fa85a" points="91,42 94,36 97,31 106,31 106,34 111,35 118,35 119,37 124,49 128,49 125,56 122,61 122,68 119,75 118,78 115,81 110,81 108,73 107,66 105,58 105,54 102,53 96,54 93,51 91,47"/>
+     <polygon fill="#2fa85a" points="95,30 95,26 99,26 98,23 101,21 104,19 106,16 103,13 108,9 114,6 122,9 133,8 144,5 156,2 167,5 178,6 194,7 200,10 194,14 190,17 179,15 177,19 179,24 175,26 172,27 170,31 170,33 168,35 167,39 164,41 160,42 159,50 158,56 156,55 154,50 154,45 151,42 148,41 144,46 143,51 141,45 140,41 137,40 134,39 132,39 133,41 129,46 124,48 122,42 119,37 119,35 120,31 117,31 115,31 114,29 112,31 111,29 111,27 107,25 107,26 104,26 102,26 99,29 99,31 97,31"/>
+     <polygon fill="#ff4b4b" points="116,8 122,9 133,8 144,5 156,2 167,5 178,6 194,7 200,10 194,14 190,17 179,15 177,19 174,26 173,24 167,19 158,21 148,22 139,18 133,20 128,21 126,25 122,26 121,24 118,20 116,16 116,14 117,10"/>
+     <polygon fill="#ff4b4b" points="113,21 118,20 122,21 121,24 118,25 117,24 113,23"/>
+     <polygon fill="#2fd16a" points="97,22 101,21 104,22 104,26 102,26 99,26 99,24"/>
+     <polygon fill="#2fd16a" points="97,21 101,21 99,18 97,16 97,18"/>
+     <polygon fill="#2fa85a" points="172,34 175,32 178,31 179,29 178,25 177,29 175,31 173,34"/>
+     <polygon fill="#2fa85a" points="163,73 168,70 172,66 176,66 179,65 181,71 185,76 183,84 178,84 175,82 172,80 164,81 163,76"/>
+    </g>
+    <g font-size="3.6" fill="#fff" font-family="system-ui,sans-serif" text-anchor="middle" paint-order="stroke" stroke="#000" stroke-width=".7">
+     <text x="45" y="31">États-Unis</text><text x="40" y="14">Canada</text><text x="68" y="64">Brésil</text><text x="111" y="54">Afrique</text><text x="101" y="24">France</text><text x="118" y="23">Ukraine</text><text x="152" y="14">Russie</text><text x="158" y="33">Chine</text><text x="143" y="44">Inde</text><text x="173" y="76">Australie</text><text x="42" y="43">Mexique</text><text x="63" y="82">Argentine</text><text x="176" y="30">Japon</text><text x="128" y="41">Arabie</text><text x="113" y="78">Afr. du Sud</text><text x="160" y="56">Indonésie</text>
+    </g>
+    <g display="none" stroke="#06243f" stroke-width=".6">
+     <polygon fill="#ff9f1c" points="12,18 52,14 62,28 54,42 40,48 24,40 14,30"/>
+     <polygon fill="#2fd16a" points="42,52 58,52 62,70 52,92 44,76"/>
+     <polygon fill="#2fd16a" points="86,22 96,19 98,30 88,34 82,30"/>
+     <polygon fill="#2fd16a" points="84,38 106,36 112,60 100,82 90,64"/>
+     <polygon fill="#ff4b4b" points="104,12 168,10 176,28 150,32 120,28 106,22"/>
+     <polygon fill="#2fd16a" points="124,34 160,34 156,56 136,60 126,48"/>
+     <polygon fill="#2fd16a" points="150,70 178,68 182,84 160,88"/>
+     <polygon fill="#2fd16a" points="78,28 83,26 84,33 79,35"/>
+     <polygon fill="#ff4b4b" points="96,26 106,25 107,31 97,32"/>
+    </g>
+    <g display="none" font-size="5" fill="#fff" font-family="system-ui,sans-serif" text-anchor="middle" paint-order="stroke" stroke="#000" stroke-width=".8">
+     <text x="34" y="32">États-Unis</text><text x="52" y="70">Brésil</text><text x="80" y="42">France</text>
+     <text x="101" y="52">Afrique</text><text x="138" y="19">Russie</text><text x="102" y="38">Ukraine</text>
+     <text x="142" y="48">Inde / Chine</text><text x="166" y="80">Australie</text>
+    </g>
+   </svg>
+   <div class="hrs" id="hrs"></div><div class="planet" aria-hidden="true"><canvas id="pl" width="176" height="176"></canvas><svg viewBox="0 0 60 60"><defs><clipPath id="pc"><circle cx="30" cy="30" r="27"/></clipPath><radialGradient id="ps" cx=".35" cy=".3" r=".8"><stop offset="0" stop-color="#fff" stop-opacity=".35"/><stop offset=".55" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".8"/></radialGradient><g id="ld" fill="#3f9b4f"><path d="M4 14l10-4 8 3 3 9-6 6 2 8-7 10-5-8 1-10-6-6z"/><path d="M28 12l8-3 10 2 8 6-2 7-8-1-5 5-6-3z"/><path d="M30 34l8 2 4 9-5 9-6-6z"/><ellipse cx="16" cy="20" rx="4" ry="2" fill="#c9b26b"/></g><g id="cl" fill="#fff" opacity=".55"><ellipse cx="12" cy="24" rx="7" ry="1.6"/><ellipse cx="40" cy="34" rx="8" ry="1.6"/><ellipse cx="26" cy="46" rx="6" ry="1.4"/></g></defs><circle cx="30" cy="30" r="27" fill="#1565c0"/><g clip-path="url(#pc)"><g class="rot"><use href="#ld"/><use href="#ld" x="60"/><use href="#ld" x="120"/><use href="#cl"/><use href="#cl" x="60"/><use href="#cl" x="120"/></g><ellipse cx="30" cy="4" rx="16" ry="5" fill="#fff"/><ellipse cx="30" cy="57" rx="14" ry="4" fill="#fff"/></g><circle cx="30" cy="30" r="27" fill="url(#ps)"/></svg></div>
+  </div>
+  <div class="charts" id="charts"></div>
+  <div class="note">Prototype : toutes les données sont simulées, rien n’est un conseil d’investissement.</div>
+ </div>
+</div>
+<section id="reglages" hidden></section>
+<section id="plans" hidden></section>
+<nav><a class="on" href="#accueil"><span>⌂</span>Accueil</a><a href="#marches"><span>▥</span>Marchés</a><a href="#portefeuille"><span>▤</span>Portefeuille</a><a href="#alertes"><span>◔</span>Alertes</a><a href="#reglages"><span>⚙</span>Réglages</a></nav>
+<script>
+(function(){
+var cfg=[["5 minutes",1.1,"BUY"],["15 minutes",-1.1,"SELL"],["30 minutes",0,"RANGE"],["1 heure",1.0,"BUY"],["4 heures",-1.0,"SELL"],["Journalier",0,"RANGE"]];
+var seed=7;function r(){seed=(seed*16807)%2147483647;return seed/2147483647}
+var charts=[];window.GC=charts;var box=document.getElementById("charts");
+cfg.forEach(function(c){
+ var d=document.createElement("div");d.className="box ch";
+ d.innerHTML='<div class="lb"><b style="color:var(--tx)">S&amp;P 500</b> · temps réel · '+c[0]+'</div><div class="cv"><canvas></canvas></div><div class="vg"><i></i></div><div class="vn"><span class="up">Achat <b>50</b> %</span><span>Volume en temps réel</span><span class="dn">Vente <b>50</b> %</span></div><div class="sig '+c[2]+'">'+c[2]+'</div>';
+ box.appendChild(d);
+ var p=100,cs=[];
+ for(var i=0;i<260;i++){var o=p,cl=o+(r()-.5)*5+(i<220?(100-p)*.04:c[1]);cs.push({o:o,c:cl,h:Math.max(o,cl)+r()*2,l:Math.min(o,cl)-r()*2});p=cl}
+ var ch0={ix:charts.length,cv:d.querySelector("canvas"),cs:cs,dr:c[1],el:d,bp:c[2]==="BUY"?68:c[2]==="SELL"?32:50};charts.push(ch0);vg(ch0);
+});
+function sma(a,n,i){if(i<n-1)return null;var s=0;for(var j=i-n+1;j<=i;j++)s+=a[j].c;return s/n}
+function hl(a,n,i,up){var m=up?-1e9:1e9;for(var j=Math.max(0,i-n+1);j<=i;j++)m=up?Math.max(m,a[j].h):Math.min(m,a[j].l);return m}
+function draw(ch){
+ var cv=ch.cv,dpr=window.devicePixelRatio||1,w=cv.clientWidth,h=cv.clientHeight;
+ if(!w||!h)return;cv.width=w*dpr;cv.height=h*dpr;
+ var x=cv.getContext("2d");x.setTransform(dpr,0,0,dpr,0,0);x.clearRect(0,0,w,h);
+ var a=ch.cs,N=34,s0=a.length-N,ix=ch.ix,Ls=[],bb=null,ic=null,k;
+ function ser(f){var o=[];for(var q=0;q<N;q++)o.push(f(s0+q));return o}
+ function T(i,n){return(hl(a,n,i,1)+hl(a,n,i,0))/2}
+ if(ix<3){var m=ser(function(i){return sma(a,20,i)});bb={m:m,u:[],l:[]};ser(function(i){var mm=sma(a,20,i),q=0;for(var j=i-19;j<=i;j++)q+=Math.pow(a[j].c-mm,2);q=Math.sqrt(q/20);bb.u.push(mm+2*q);bb.l.push(mm-2*q)});Ls=[bb.u,bb.l]}
+ else if(ix===3)Ls=[ser(function(i){return sma(a,50,i)}),ser(function(i){return sma(a,200,i)})];
+ else{ic={t:ser(function(i){return T(i,9)}),k:ser(function(i){return T(i,26)}),a:ser(function(i){return(T(i-26,9)+T(i-26,26))/2}),b:ser(function(i){return T(i-26,52)}),c:ser(function(i){return a[i+26]?a[i+26].c:null})};Ls=[ic.t,ic.k,ic.a,ic.b]}
+ var mn=1e9,mx=-1e9;
+ for(k=0;k<N;k++){mn=Math.min(mn,a[s0+k].l);mx=Math.max(mx,a[s0+k].h)}
+ var lo=mn-(mx-mn)*.6,hi=mx+(mx-mn)*.6;
+ Ls.forEach(function(v){v.forEach(function(q){if(q!=null){q=Math.max(lo,Math.min(hi,q));mn=Math.min(mn,q);mx=Math.max(mx,q)}})});
+ var bw=w/N,y=function(v){return 4+(1-(v-mn)/(mx-mn))*(h-8)},X=function(q){return q*bw+bw/2};
+ x.strokeStyle="#16222f";x.lineWidth=1;for(var g=1;g<4;g++){x.beginPath();x.moveTo(0,h*g/4);x.lineTo(w,h*g/4);x.stroke()}
+ function ln(v,col,wd,dash){x.beginPath();var on=false;v.forEach(function(q,i){if(q==null){on=false;return}on?x.lineTo(X(i),y(q)):x.moveTo(X(i),y(q));on=true});x.strokeStyle=col;x.lineWidth=wd;x.setLineDash(dash||[]);x.stroke();x.setLineDash([])}
+ if(bb){x.beginPath();bb.u.forEach(function(q,i){i?x.lineTo(X(i),y(q)):x.moveTo(X(i),y(q))});for(k=N-1;k>=0;k--)x.lineTo(X(k),y(bb.l[k]));x.closePath();x.fillStyle="rgba(168,85,247,.14)";x.fill()}
+ if(ic)for(k=0;k<N-1;k++){x.beginPath();x.moveTo(X(k),y(ic.a[k]));x.lineTo(X(k+1),y(ic.a[k+1]));x.lineTo(X(k+1),y(ic.b[k+1]));x.lineTo(X(k),y(ic.b[k]));x.closePath();x.fillStyle=ic.a[k]>=ic.b[k]?"rgba(67,160,71,.22)":"rgba(229,69,59,.22)";x.fill()}
+ for(k=0;k<N;k++){var c=a[s0+k],col=c.c>=c.o?"#2fd16a":"#ff4b4b";x.strokeStyle=col;x.fillStyle=col;x.lineWidth=1;x.beginPath();x.moveTo(X(k),y(c.h));x.lineTo(X(k),y(c.l));x.stroke();var t=y(Math.max(c.o,c.c)),b=y(Math.min(c.o,c.c));x.fillRect(X(k)-bw*.3,t,bw*.6,Math.max(1.5,b-t))}
+ x.font="9px system-ui";x.textBaseline="top";
+ if(bb){ln(bb.u,"#a855f7",1.2);ln(bb.l,"#a855f7",1.2);ln(bb.m,"#c9a2ff",1,[3,3]);x.fillStyle="#c9a2ff";x.fillText("Bollinger 20, 2",4,2)}
+ else if(ix===3){ln(Ls[0],"#ffb020",1.4);ln(Ls[1],"#5aa9ff",1.4);x.fillStyle="#ffb020";x.fillText("MM 50",4,2);x.fillStyle="#5aa9ff";x.fillText("MM 200",36,2)}
+ else{ln(ic.t,"#2962ff",1.2);ln(ic.k,"#c62828",1.2);ln(ic.c,"#43a047",1,[2,2]);x.fillStyle="#8ea0b3";x.fillText("Ichimoku",4,2)}
+}
+function drawOld(ch){
+ var cv=ch.cv,dpr=window.devicePixelRatio||1,w=cv.clientWidth,h=cv.clientHeight;
+ if(!w||!h)return;cv.width=w*dpr;cv.height=h*dpr;
+ var x=cv.getContext("2d");x.setTransform(dpr,0,0,dpr,0,0);x.clearRect(0,0,w,h);
+ var mn=1e9,mx=-1e9;ch.cs.forEach(function(k){mn=Math.min(mn,k.l);mx=Math.max(mx,k.h)});
+ var n=ch.cs.length,bw=w/n,ph=h,y=function(v){return 4+(1-(v-mn)/(mx-mn))*(ph-8)};
+ x.strokeStyle="#16222f";x.lineWidth=1;for(var g=1;g<4;g++){x.beginPath();x.moveTo(0,h*g/4);x.lineTo(w,h*g/4);x.stroke()}
+ ch.cs.forEach(function(k,i){
+  var col=k.c>=k.o?"#2fd16a":"#ff4b4b",cx=i*bw+bw/2;
+  x.strokeStyle=col;x.fillStyle=col;x.beginPath();x.moveTo(cx,y(k.h));x.lineTo(cx,y(k.l));x.stroke();
+  x.fillStyle=col;var t=y(Math.max(k.o,k.c)),b=y(Math.min(k.o,k.c));x.fillRect(cx-bw*.3,t,bw*.6,Math.max(1.5,b-t));
+ });
+}
+function vg(ch){var b=Math.round(ch.bp),e=ch.el,s=e.querySelectorAll(".vn b");e.querySelector(".vg i").style.width=b+"%";s[0].textContent=b;s[1].textContent=100-b}
+function all(){charts.forEach(draw)}window.GA=all;window.GV=vg;
+var mk=window.MK=[["S&P 500",0.42],["Or",0.18],["Bitcoin",-0.85],["WTI",-0.31],["CAC 40",0.27],["Nasdaq",0.66],["VIX",-1.9],["Nikkei (Tokyo)",0.35],["Hang Seng (Hong Kong)",-0.48]];
+var tb=document.getElementById("mk");
+function rows(){tb.innerHTML=mk.map(function(m){
+ var v=m[1];if(v==null)return '<tr><td>'+m[0]+'</td><td class="zero">—</td></tr>';var cls=v>0?"up":v<0?"dn":"zero";
+ if(m[0]!=="S&P 500")cls=v>=0?"up":"dn";
+ return '<tr><td>'+m[0]+'</td><td class="'+cls+'">'+(v>0?"+":"")+v.toFixed(2).replace(".",",")+' %</td></tr>'}).join("")}
+rows();
+var t=0;
+setInterval(function(){if(window.LIVE){rows();all();return}t++;
+ charts.forEach(function(ch){
+  var k=ch.cs[ch.cs.length-1],base=ch.dr>0?68:ch.dr<0?32:50;ch.bp=Math.min(92,Math.max(8,ch.bp+(r()-.5)*7+(base-ch.bp)*.1));vg(ch);
+  if(t%5===0){var o=k.c,cl=o+(r()-.5)*5+ch.dr;ch.cs.shift();ch.cs.push({o:o,c:cl,h:Math.max(o,cl)+r()*2,l:Math.min(o,cl)-r()*2})}
+  else{k.c+=(r()-.5)*2;k.h=Math.max(k.h,k.c);k.l=Math.min(k.l,k.c)}
+ });
+ mk.forEach(function(m){m[1]=Math.round((m[1]+(r()-.5)*.12)*100)/100});
+ window.onTick&&window.onTick(mk);rows();all();
+},2500);
+window.addEventListener("resize",all);all();
+})();
+</script>
+<script>
+(function(){
+var $=function(i){return document.getElementById(i)};
+var ev=[[75,"Inflation US (CPI)",3],[380,"Fed : discours du président",3],[1180,"PIB Allemagne",2],[1500,"Emploi US",3],[4400,"Décision de la Fed",3],[5000,"PCE US",2]],t0=Date.now();
+function ag(){var now=Date.now();$("ag").innerHTML=ev.map(function(e){var d=new Date(t0+e[0]*6e4),m=Math.round((d-now)/6e4),day=d.toDateString()===new Date(now).toDateString()?"auj.":d.toLocaleDateString("fr-FR",{weekday:"short"}),left=m<60?"dans "+m+" min":m<1440?"dans "+Math.floor(m/60)+" h "+("0"+m%60).slice(-2):"";return '<li class="'+(e[2]>2?"hot":"")+'"><b>'+d.toLocaleTimeString("fr-FR",{hour:"2-digit",minute:"2-digit"})+'</b> <span class="dy">'+day+'</span> '+e[1]+(left?'<em>'+left+'</em>':'')+'</li>'}).join("")}
+ag();
+var vix=17.8,hist=[],zs=[[15,"Calme"],[20,"Normal"],[25,"Peur qui monte"],[30,"Peur forte"],[40,"Très forte"],[1e9,"Panique"]];
+function zone(v){for(var i=0;i<zs.length;i++)if(v<zs[i][0])return zs[i][1]}
+function ui(){var th=+$("vs").value,fast=hist.length>5&&vix-hist[hist.length-6]>=2,al=vix>=th||fast,s=vix.toFixed(1).replace(".",",");
+ $("vv").textContent=s+" · "+zone(vix);$("vv").style.color=vix<20?"var(--gr)":vix<25?"var(--or)":"var(--rd)";
+ $("vm").style.left=Math.min(100,Math.max(0,(vix-10)/35*100))+"%";
+ var a=$("va");a.hidden=!al;if(al)a.textContent="ATTENTION VIX "+s+(fast?" : monte très vite":" : la peur monte")}
+window.onTick=function(mk){vix+=(Math.random()-.5)*.5+.02*(18-vix);vix=Math.max(11,vix);hist.push(vix);if(hist.length>12)hist.shift();mk[6][1]=Math.round((vix/17.5-1)*10000)/100;ui()};
+$("vt").onclick=function(){vix=Math.max(vix,31);hist.push(vix);ui()};$("vs").onchange=ui;ui();
+var cv=$("pl"),S=176,x=cv.getContext("2d"),im=x.createImageData(S,S),D=im.data,TW=400,TH=280,t=document.createElement("canvas");t.width=TW;t.height=TH;var tc=t.getContext("2d");
+tc.setTransform(2,0,0,2.178,0,15.56);var CM={"#2fa85a":"#2eb9a6","#2fd16a":"#2eb9a6","#ff9f1c":"#e2b248","#ff4b4b":"#e0524f","#4a5a63":"#7f95a3"};
+document.querySelectorAll(".map g:not([display]) polygon").forEach(function(p){tc.fillStyle=CM[p.getAttribute("fill")]||"#2eb9a6";var q=p.getAttribute("points").trim().split(/\s+/);tc.beginPath();q.forEach(function(s,i){var a=s.split(",");i?tc.lineTo(+a[0],+a[1]):tc.moveTo(+a[0],+a[1])});tc.fill()});
+var L=tc.getImageData(0,0,TW,TH).data;
+function nz(u,v){return Math.sin(u*61+Math.sin(v*23)*2)*Math.sin(v*47+Math.sin(u*37)*2)*.5+.5}
+function draw(rot){for(var j=0;j<S;j++)for(var i=0;i<S;i++){var px=(j*S+i)*4,X=(i+.5)/S*2-1,Y=1-(j+.5)/S*2,r=X*X+Y*Y;if(r>1){D[px+3]=0;continue}
+ var Z=Math.sqrt(1-r),yy=Y*.92+Z*.39,zz=-Y*.39+Z*.92,lat=Math.asin(yy),lon=Math.atan2(X,zz)-rot,u=((lon/6.2832+.5)%1+1)%1,v=.5-lat/3.1416;
+ var ti=(Math.min(TH-1,Math.max(0,v*TH|0))*TW+(u*TW|0))*4+3,land=L[ti]>128,n=nz(u,v),R,G,B;
+ if(land){R=L[ti-3];G=L[ti-2];B=L[ti-1]}else{R=14;G=44+n*10;B=108+n*14}
+ var c=0;R+=(255-R)*c;G+=(255-G)*c;B+=(255-B)*c;
+ var df=Math.max(0,-.5*X+.5*Y+.7*Z),sh=.3+.8*df,rim=Math.pow(1-Z,4)*.6*(.25+df);
+ var sp=0;D[px]=Math.min(255,R*sh+25*rim+sp);D[px+1]=Math.min(255,G*sh+80*rim+sp);D[px+2]=Math.min(255,B*sh+200*rim+sp);D[px+3]=Math.min(255,(1-r)*S*2.5)}x.putImageData(im,0,0)}
+var rot=0;draw(rot);if(!matchMedia("(prefers-reduced-motion: reduce)").matches)setInterval(function(){rot+=.03;draw(rot)},70);
+})();
+</script>
+<script>
+(function(){
+var $=function(i){return document.getElementById(i)};
+var aw="",gr="";
+for(var i=0;i<10;i++){var y=29-i*2.7,sc=1-i*.045;[-1,1].forEach(function(s){var cx=20+s*3*sc;
+ aw+='<line x1="'+(cx+s)+'" y1="'+(y-3*sc)+'" x2="'+(cx+s*6)+'" y2="'+(y-16)+'" stroke="#e8c765" stroke-width=".45"/>';
+ gr+='<ellipse cx="'+cx+'" cy="'+y+'" rx="'+2.1*sc+'" ry="'+3.5*sc+'" transform="rotate('+s*26+' '+cx+' '+y+')" fill="url(#gr)" stroke="#a8730f" stroke-width=".25"/>'})}
+gr+='<ellipse cx="20" cy="3" rx="1.7" ry="3.2" fill="url(#gr)" stroke="#a8730f" stroke-width=".25"/>';
+document.querySelector(".sheaf").outerHTML='<svg class="ear" viewBox="-6 -14 52 78" role="img" aria-label="Épi de blé"><defs><linearGradient id="gr" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffe08a"/><stop offset="1" stop-color="#c88a12"/></linearGradient></defs><path d="M20 62C21 50 19 40 20 30" stroke="#b79a3a" stroke-width="1.4" fill="none"/>'+aw+gr+'</svg>';
+function bar(x,y,w){return '<polygon points="'+[x+2,y,x+w-2,y,x+w-5,y-4,x+5,y-4]+'" fill="url(#gt)"/><polygon points="'+[x,y+9,x+w,y+9,x+w-2,y,x+2,y]+'" fill="url(#gf)" stroke="#8a5a00" stroke-width=".3"/><line x1="'+(x+3)+'" y1="'+(y+1.2)+'" x2="'+(x+w-3)+'" y2="'+(y+1.2)+'" stroke="#fff" stroke-opacity=".6" stroke-width=".5"/><text x="'+(x+w/2)+'" y="'+(y+6.3)+'" font-size="2.6" text-anchor="middle" fill="#7a4e00" font-family="system-ui,sans-serif">OR 999,9</text>'}
+document.querySelector(".bars").outerHTML='<svg class="bars" viewBox="0 0 70 44" role="img" aria-label="Lingots d’or"><defs><linearGradient id="gf" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffe58a"/><stop offset=".5" stop-color="#d9a21b"/><stop offset="1" stop-color="#a87408"/></linearGradient><linearGradient id="gt" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff6c2"/><stop offset="1" stop-color="#f0c43a"/></linearGradient></defs><ellipse cx="35" cy="42" rx="32" ry="2.5" fill="#000" opacity=".5"/>'+bar(3,31,30)+bar(37,31,30)+bar(20,20,30)+'</svg>';
+function op(tz,h1,m1,h2,m2){var g={};new Intl.DateTimeFormat("en-GB",{timeZone:tz,weekday:"short",hour:"numeric",minute:"numeric",hour12:false}).formatToParts(new Date()).forEach(function(a){g[a.type]=a.value});var m=(+g.hour%24)*60+ +g.minute;return g.weekday!=="Sat"&&g.weekday!=="Sun"&&m>=h1*60+m1&&m<h2*60+m2}
+var H=[["NY","15 h 30","America/New_York",9,30,16,0],["Tokyo","01 h 00","Asia/Tokyo",9,0,15,0],["HK","02 h 30","Asia/Hong_Kong",9,30,16,0]];
+function hr(){$("hrs").innerHTML="Ouvertures (Paris)<br>"+H.map(function(h){return h[0]+" "+h[1]+" "+(op(h[2],h[3],h[4],h[5],h[6])?'<span class="o">●</span>':'<span class="c">○</span>')}).join("<br>")}
+hr();setInterval(hr,60000);
+var G=[["Moyennes mobiles",["EMA 9","EMA 21","EMA 50","EMA 200","SMA 20","SMA 50","SMA 200"],[1]],["Bandes",["Bollinger 20, 2","Keltner 20, 2 ATR"],[]],["Oscillateurs",["RSI 14","MACD 12, 26, 9","ATR 14"],[0]],["Calques du graphique",["Supports et résistances auto","Fibonacci auto","Zones (rectangles)","VWAP","Ichimoku"],[0,3]],["Panneaux de l’accueil",["Prochaines annonces","Anticipations de taux","Taux réels","Force des devises","Positionnement COT","Régime de marché","Derniers chiffres US","Lecture multi-unités de temps","Analyse du jour"],[0,7]]];
+function sel(l,o,d){return '<label>'+l+'<select>'+o.map(function(v,i){return '<option'+(i===d?' selected':'')+'>'+v+'</option>'}).join("")+'</select></label>'}
+$("reglages").innerHTML='<div class="rg"><div class="box"><h2>Réglages</h2>'+sel("Unité du graphique",["1 min","5 min","15 min","1 h","4 h","1 jour"],3)+sel("Bougies",["Japonaises traditionnelles","Heikin Ashi"],0)+sel("Seuil du gyrophare BUY / SELL",["90 %","95 %","98 %"],1)+sel("Me prévenir avant une annonce",["5 min","15 min","30 min","1 h"],1)+'<p class="note">Prototype : ces choix ne changent pas encore l’écran.</p></div>'+G.map(function(g){return '<div class="box"><h2>'+g[0]+'</h2>'+g[1].map(function(n,i){return '<label><input type="checkbox"'+(g[2].indexOf(i)>-1?" checked":"")+'> '+n+'</label>'}).join("")+'</div>'}).join("")+'</div>';
+var nv=document.querySelectorAll("nav a");
+nv.forEach(function(a){a.onclick=function(e){e.preventDefault();var s=a.getAttribute("href")==="#reglages";document.querySelector(".app").hidden=s;$("reglages").hidden=!s;$("plans").hidden=true;nv.forEach(function(b){b.classList.toggle("on",b===a)});window.dispatchEvent(new Event("resize"))}});
+var B=document.querySelector(".brand"),va=$("va");
+var gg=document.createElement("div"),gr=document.createElement("div");gg.className="gg";gr.className="gr";gr.appendChild($("bx-vix"));gr.appendChild($("bx-sen"));gg.appendChild(gr);gg.appendChild(document.querySelector(".vol"));B.insertBefore(gg,va);
+var bp=document.createElement("button");bp.id="bp";bp.type="button";bp.className="bp";bp.textContent="Plans de trading";B.insertBefore(bp,va);
+document.querySelector("#reglages .rg .box").appendChild(document.querySelector("#bx-vix .vc"));
+var PL=window.PLN=[["Cassure de l’ouverture américaine","Les 30 premières minutes après 15 h 30 (heure de Paris)","Repérer le plus haut et le plus bas de ces 30 minutes, puis entrer à la cassure de l’un des deux avec un volume anormal.","De l’autre côté du range.","1,5 à 2 fois le risque pris."],["Retour au VWAP","Journée de tendance, sur 5 ou 15 min","Acheter le repli vers le VWAP quand le prix est au-dessus et que le volume se calme (l’inverse en baisse).","Juste sous le VWAP.","Le dernier plus haut du jour."],["Tendance MM50 / MM200","Journalier, MM50 au-dessus de la MM200 (golden cross)","Entrer sur un repli vers la MM50, quand la bougie repart à la hausse.","Sous le dernier creux.","Rester tant que la MM50 reste au-dessus ; sortir au death cross."],["Rebond RSI sur support","1 h ou 4 h, RSI 14 sous 30","Attendre un support ou un niveau de Fibonacci, puis une bougie de retournement avec du volume.","Sous le support.","Le milieu des bandes de Bollinger."],["Sortie du nuage Ichimoku","4 h ou Journalier","Entrer quand le prix sort du nuage par le haut, avec la Tenkan-sen au-dessus de la Kijun-sen et la Chikou libre.","Sous le nuage.","La prochaine résistance automatique."],["Autour des annonces (Fed, CPI)","Avant une annonce de l’agenda","Ne pas entrer dans les 30 minutes qui précèdent. Attendre la première réaction, puis le retest du niveau cassé.","Au-delà du point extrême de la réaction.","2 fois le risque ; réduire la taille de moitié si le VIX dépasse 25."]];
+$("plans").innerHTML='<div class="rg"><div class="box"><h2>Plans de trading</h2><p class="note">Méthodes classiques, très répandues chez les traders professionnels. Elles servent à s’entraîner (mode démo, replay), ce ne sont pas des conseils d’investissement. Règle commune : risquer au plus 1 % du capital par trade. L’appli ne passe aucun ordre.</p><button type="button" id="bk" class="bp">← Accueil</button></div>'+PL.map(function(p){return '<div class="box pl"><h2>'+p[0]+'</h2><p><b>Quand</b> : '+p[1]+'</p><p><b>Entrée</b> : '+p[2]+'</p><p><b>Stop</b> : '+p[3]+'</p><p><b>Objectif</b> : '+p[4]+'</p></div>'}).join("")+'</div>';
+bp.onclick=function(){document.querySelector(".app").hidden=true;$("reglages").hidden=true;$("plans").hidden=false;nv.forEach(function(b){b.classList.remove("on")})};
+$("bk").onclick=function(){nv[0].click()};
+})();
+</script>
+<style>.rg input{width:150px;background:#0a1018;color:#e8eef5;border:1px solid #1f2c3b;border-radius:6px;padding:4px 6px;font:inherit}</style>
+<script>
+(function(){
+var $=function(i){return document.getElementById(i)};
+function S(k,v){try{if(v===undefined)return localStorage.getItem(k);localStorage.setItem(k,v)}catch(e){}return null}
+window.LIVE=true;
+var INS={"BTC/USDT":"BTCUSDT","ETH/USDT":"ETHUSDT","SOL/USDT":"SOLUSDT","Or (PAXG)":"PAXGUSDT","EUR/USD (EURUSDT)":"EURUSDT"},IV=["5m","15m","30m","1h","4h","1d"],LB=["5 minutes","15 minutes","30 minutes","1 heure","4 heures","Journalier"];
+var sym=S("gd_sym")||"BTCUSDT",key=S("gd_key")||"",ACT=(S("gd_act")||"AAPL,NVDA,TSLA,TTE").split(","),ws,T=0,AQ={};
+var H="https://data-api.binance.vision",W="wss://data-stream.binance.vision/stream?streams=",MK=window.MK;
+var US=["SPY","USO","EWQ","QQQ","VIXY","EWJ","EWH"],IDX={SPY:0,USO:3,EWQ:4,QQQ:5,VIXY:6,EWJ:7,EWH:8},note=document.querySelector(".col > .note");
+MK[3][0]="WTI · USO";MK[4][0]="CAC 40 · EWQ";MK[5][0]="Nasdaq · QQQ";MK[6][0]="VIX · VIXY";MK[7][0]="Nikkei · EWJ";MK[8][0]="Hang Seng · EWH";
+[0,3,4,5,6,7,8].forEach(function(i){MK[i][1]=null});
+if(note)note.textContent="Cours en direct : Binance (crypto, or PAXG, euro) et Finnhub (ETF et actions US, clé gratuite). Actualités, agenda, carte et VIX restent des exemples.";
+$("vv").textContent="n/d (source gratuite à ajouter)";$("vv").style.color="var(--mut)";$("vm").style.display="none";
+function nm(){for(var k in INS)if(INS[k]===sym)return k}
+function sig(ch){var a=ch.cs,n=a.length,r=0,i;for(i=n-14;i<n;i++)r+=a[i].h-a[i].l;r/=14;var d=a[n-1].c-a[n-11].c,s=d>r*1.2?"BUY":d<-r*1.2?"SELL":"RANGE",e=ch.el.querySelector(".sig");e.className="sig "+s;e.textContent=s}
+function redraw(){if(Date.now()-T>400){T=Date.now();GA()}}
+function load(){
+ if(ws){ws.onclose=null;ws.close()}if(/^F:/.test(sym)){if(window.GF)window.GF(sym);return}
+ GC.forEach(function(ch,i){fetch(H+"/api/v3/klines?symbol="+sym+"&interval="+IV[i]+"&limit=300").then(function(r){return r.json()}).then(function(d){ch.cs=d.map(function(k){return{t:k[0],o:+k[1],h:+k[2],l:+k[3],c:+k[4],v:+k[5]}});ch.bp=50;ch.el.querySelector(".lb").innerHTML='<b style="color:var(--tx)">'+nm()+'</b> · Binance · temps réel · '+LB[i];sig(ch);GA()}).catch(function(){if(note)note.textContent="Binance injoignable : graphiques simulés."})});
+ ws=new WebSocket(W+IV.map(function(v){return sym.toLowerCase()+"@kline_"+v}).join("/"));
+ ws.onmessage=function(m){var k=JSON.parse(m.data).data.k,ch=GC[IV.indexOf(k.i)];if(!ch||!ch.cs||ch.cs.length<20)return;var a=ch.cs,c={t:k.t,o:+k.o,h:+k.h,l:+k.l,c:+k.c,v:+k.v};
+  if(a[a.length-1].t===k.t)a[a.length-1]=c;else if(a[a.length-1].t){a.push(c);a.shift()}
+  ch.bp=+k.v>0?100*k.V/k.v:50;GV(ch);sig(ch);redraw()};
+ ws.onclose=function(){setTimeout(load,4000)}
+}
+function tk(){var w=new WebSocket(W+"btcusdt@ticker/paxgusdt@ticker");w.onmessage=function(m){var d=JSON.parse(m.data).data;MK[d.s==="BTCUSDT"?2:1][1]=Math.round(+d.P*100)/100};w.onclose=function(){setTimeout(tk,4000)}}
+var ac=document.createElement("div");ac.className="box";ac.innerHTML='<h2>Mes actions US (temps réel)</h2><table class="mk" id="act"></table>';
+$("mk").closest(".box").after(ac);
+function render(){$("act").innerHTML=key?ACT.map(function(s){var q=AQ[s];if(!q)return"<tr><td>"+s+"</td><td></td><td>—</td></tr>";var d=q.dp||0;return"<tr><td>"+s+"</td><td>"+q.c.toFixed(2).replace(".",",")+" $</td><td class=\""+(d>=0?"up":"dn")+"\">"+(d>0?"+":"")+d.toFixed(2).replace(".",",")+" %</td></tr>"}).join(""):"<tr><td>Ajoute ta clé gratuite Finnhub dans Réglages.</td></tr>"}
+function poll(){if(!key){render();return}US.concat(ACT).forEach(function(s){fetch("https://finnhub.io/api/v1/quote?symbol="+s+"&token="+key).then(function(r){return r.json()}).then(function(q){if(!q||!q.c)return;AQ[s]=q;if(s in IDX)MK[IDX[s]][1]=Math.round((q.dp||0)*100)/100;render()}).catch(function(){})})}
+var b=document.createElement("div");b.className="box";
+b.innerHTML='<h2>Données en direct</h2><label>Clé Finnhub (gratuite)<input id="gk" type="password" value="'+key+'"></label><label>Actions US à suivre<input id="ga" value="'+ACT.join(",")+'"></label><label>Graphiques<select id="gs">'+Object.keys(INS).map(function(k){return'<option value="'+INS[k]+'"'+(INS[k]===sym?" selected":"")+'>'+k+'</option>'}).join("")+'</select></label><button class="bp" id="gb" type="button">Enregistrer</button>';
+document.querySelector("#reglages .rg").appendChild(b);
+$("gb").onclick=function(){key=$("gk").value.trim();S("gd_key",key);ACT=$("ga").value.toUpperCase().split(",").map(function(x){return x.trim()}).filter(Boolean).slice(0,8);S("gd_act",ACT.join(","));var ns=$("gs").value;S("gd_sym",ns);if(ns!==sym){sym=ns;load()}poll();render()};
+load();tk();poll();setInterval(poll,20000);
+})();
+</script>
+<script>
+(function(){
+var $=function(i){return document.getElementById(i)};
+function S(k){try{return localStorage.getItem(k)}catch(e){return null}}
+var EV=[["2026-12-15T13:30:00Z","Inflation PPI (prix de production)",2],["2027-01-08T13:30:00Z","Emploi US (rapport de décembre)",3],["2027-01-13T13:30:00Z","Inflation CPI (décembre)",3],["2027-01-14T13:30:00Z","Inflation PPI (décembre)",2],["2027-01-27T19:00:00Z","Fed : décision de taux",3],["2027-01-27T19:30:00Z","Fed : conférence de presse",3],["2027-02-05T13:30:00Z","Emploi US (janvier)",3],["2027-02-11T13:30:00Z","Inflation CPI (janvier)",3],["2027-03-05T13:30:00Z","Emploi US (février)",3],["2027-03-10T13:30:00Z","Inflation CPI (février)",3],["2027-03-17T18:00:00Z","Fed : décision de taux",3],["2027-04-02T12:30:00Z","Emploi US (mars)",3],["2027-04-13T12:30:00Z","Inflation CPI (mars)",3],["2027-04-28T18:00:00Z","Fed : décision de taux",3]],ER=[];
+$("ag").previousElementSibling.textContent="Agenda (dates officielles Fed et BLS)";
+function ag(){var now=Date.now(),L=EV.map(function(e){return{t:new Date(e[0]).getTime(),n:e[1],h:e[2]>2}}).concat(ER).filter(function(e){return e.t>now-36e5}).sort(function(a,b){return a.t-b.t}).slice(0,9);
+ $("ag").innerHTML=L.map(function(e){var d=new Date(e.t),m=Math.round((e.t-now)/6e4),l=e.d?"":m<0?"en cours":m<60?"dans "+m+" min":m<1440?"dans "+Math.floor(m/60)+" h "+("0"+m%60).slice(-2):"";
+  return'<li class="'+(e.h?"hot":"")+'"><b>'+(e.d?"":d.toLocaleTimeString("fr-FR",{hour:"2-digit",minute:"2-digit"}))+'</b> <span class="dy">'+d.toLocaleDateString("fr-FR",{weekday:"short",day:"numeric",month:"short"})+'</span> '+e.n+(l?'<em>'+l+'</em>':'')+'</li>'}).join("")}
+function earn(){var k=S("gd_key");if(!k)return;var a=(S("gd_act")||"AAPL,NVDA,TSLA,TTE").split(","),f=new Date().toISOString().slice(0,10),t=new Date(Date.now()+60*864e5).toISOString().slice(0,10);ER=[];
+ a.forEach(function(s){fetch("https://finnhub.io/api/v1/calendar/earnings?from="+f+"&to="+t+"&symbol="+s+"&token="+k).then(function(r){return r.json()}).then(function(j){(j.earningsCalendar||[]).forEach(function(x){ER.push({t:Date.parse(x.date+"T12:00:00Z"),d:1,n:"Résultats "+x.symbol+(x.hour==="bmo"?" (avant ouverture)":x.hour==="amc"?" (après clôture)":""),h:false})});ag()}).catch(function(){})})}
+var KW=/fed|powell|warsh|trump|tariff|inflation|cpi|payroll|jobs|rate cut|rate hike|war|iran|ukraine|china|treasury|recession|shutdown|sanction|oil/i;
+function news(){var k=S("gd_key"),u=document.querySelector(".news"),h=u.previousElementSibling;if(!k){h.textContent="Actualités (exemples simulés – clé Finnhub requise)";return}
+ fetch("https://finnhub.io/api/v1/news?category=general&token="+k).then(function(r){return r.json()}).then(function(a){if(!a||!a.length)return;h.textContent="Actualités Wall Street (en direct)";
+  u.innerHTML=a.slice(0,8).map(function(n){var m=Math.round((Date.now()/1000-n.datetime)/60);return'<li class="'+(KW.test(n.headline)?"hot":"")+'"><a href="'+n.url+'" target="_blank" rel="noopener" style="color:inherit;text-decoration:none">'+n.headline.replace(/</g,"&lt;")+'</a><div class="note">'+n.source+" · il y a "+(m<60?m+" min":Math.floor(m/60)+" h")+'</div></li>'}).join("")}).catch(function(){})}
+function refresh(){news();earn();ag()}
+var PL=[["Zone de valeur et POC","La veille a un point de contrôle (POC, prix le plus échangé) et une zone de valeur (70 % du volume).","Le prix ouvre hors de la zone, y rentre et tient 2 bougies de 30 min : viser la traversée de la zone, avec un volume qui soutient.","Au-delà de l’extrême de la bougie de rentrée.","Le POC, puis l’autre bord de la zone."],
+["Balayage de liquidité","Un plus haut ou plus bas évident (veille, semaine, support auto) concentre les stops.","Le prix perce le niveau avec un volume anormal, puis réintègre le range : entrer dans le sens du retour, à la clôture de la bougie qui réintègre.","Juste au-delà de la mèche du balayage.","Milieu du range, puis VWAP ; sortir 50 % à 1R."],
+["Tendance du jour au VWAP","Prix au-dessus d’un VWAP montant (l’inverse en baisse), volume supérieur à la moyenne.","Acheter les retours vers le VWAP ou ses bandes à ±1 écart-type, avec une bougie de rejet.","Sous la bande basse ou sous le VWAP clôturé.","Bande à +2 écarts-types ou plus haut du jour ; remonter le stop sous chaque creux."],
+["Alignement multi-unités","Mensuel, hebdomadaire et journalier dans le même sens.","Entrer en 1 h ou 15 min, uniquement dans ce sens, sur repli vers la MM21 ou la Kijun-sen.","Sous le dernier creux de l’unité d’entrée.","Dernier extrême de l’unité supérieure ; jamais contre le journalier."],
+["Régime de volatilité","VIX sous 15 : marché calme, retours à la moyenne. VIX de 20 à 30 : tendances rapides, taille réduite.","Stop à 1,5 à 2 ATR 14. Taille = risque en euros ÷ distance du stop.","1,5 à 2 ATR de l’entrée.","Si le VIX gagne 2 points en une séance, couper la taille de moitié."],
+["Force relative","Une valeur qui tient ou monte pendant que l’indice baisse est un leader caché.","L’acheter quand l’indice repart, avec du volume.","Sous le plus bas de la séance de la valeur.","Tant qu’elle surperforme l’indice."],
+["Deuxième réaction après une annonce","Fed, CPI, emploi : le premier mouvement est souvent un piège.","Rien dans les 30 min avant. Attendre 15 à 30 min après, puis entrer sur le retest du niveau cassé, avec volume.","Au-delà de l’extrême de la première bougie d’annonce.","2R, avec la moitié de la taille habituelle."],
+["Gestion de position","Risque de 0,5 à 1 % du capital par trade ; perte maximale de 2 à 3 % par jour.","Sortir 50 % à 1R, mettre le stop au prix d’entrée, laisser courir le reste.","Celui du plan choisi.","Trailing sous la MM21 ou la Kijun-sen ; arrêter la journée après 2 pertes d’affilée."]];
+$("plans").innerHTML='<div class="rg"><div class="box"><h2>Plans de trading professionnels</h2><p class="note">Méthodes classiques des professionnels : profil de volume, liquidité, VWAP, volatilité, discipline de risque. Elles servent à s’entraîner en démo et avec le replay. Elles ne garantissent aucun gain et ne sont pas des conseils d’investissement. L’appli ne passe aucun ordre.</p><button type="button" id="bk" class="bp">← Accueil</button></div>'+PL.map(function(p){return'<div class="box pl"><h2>'+p[0]+'</h2><p><b>Contexte</b> : '+p[1]+'</p><p><b>Entrée</b> : '+p[2]+'</p><p><b>Stop</b> : '+p[3]+'</p><p><b>Sortie</b> : '+p[4]+'</p></div>'}).join("")+'</div>';
+$("bk").onclick=function(){document.querySelector("nav a").click()};
+$("gb").addEventListener("click",function(){setTimeout(refresh,500)});
+refresh();setInterval(ag,3e4);setInterval(news,12e4);setInterval(earn,18e5);
+})();
+</script>
+<script>
+(function(){
+var u=document.querySelector(".news"),C={};
+try{C=JSON.parse(localStorage.getItem("gd_tr")||"{}")}catch(e){}
+function save(){try{var k=Object.keys(C);if(k.length>150)k.slice(0,k.length-150).forEach(function(x){delete C[x]});localStorage.setItem("gd_tr",JSON.stringify(C))}catch(e){}}
+function tr(a){var t=a.textContent;if(a.dataset.o)return;a.dataset.o=t;
+ if(C[t]){a.textContent=C[t];return}
+ fetch("https://api.mymemory.translated.net/get?langpair=en|fr&q="+encodeURIComponent(t.slice(0,450))).then(function(r){return r.json()}).then(function(j){var f=j&&j.responseData&&j.responseData.translatedText;
+  if(f&&!/MYMEMORY|INVALID|QUERY LENGTH/i.test(f)){var d=document.createElement("textarea");d.innerHTML=f;f=d.value;C[t]=f;a.textContent=f;save()}}).catch(function(){})}
+function run(){u.querySelectorAll("a").forEach(tr)}
+new MutationObserver(run).observe(u,{childList:true});run();
+})();
+</script>
+<script>
+(function(){
+var $=function(i){return document.getElementById(i)};
+function S(k,v){try{if(v===undefined)return localStorage.getItem(k);localStorage.setItem(k,v)}catch(e){}return null}
+function el(h){var d=document.createElement("div");d.innerHTML=h;return d.firstChild}
+var G=[["Crypto (Binance, temps réel)",{"BTC/USDT":"BTCUSDT","ETH/USDT":"ETHUSDT","SOL/USDT":"SOLUSDT","BNB/USDT":"BNBUSDT","XRP/USDT":"XRPUSDT","DOGE/USDT":"DOGEUSDT","Or (PAXG)":"PAXGUSDT","EUR/USD (EURUSDT)":"EURUSDT"}],
+["Indices (ETF US)",{"S&P 500 (SPY)":"SPY","Nasdaq 100 (QQQ)":"QQQ","Dow Jones (DIA)":"DIA","Russell 2000 (IWM)":"IWM","VIX court terme (VIXY)":"VIXY"}],
+["Monde (ETF US)",{"France – CAC 40 (EWQ)":"EWQ","Allemagne – DAX (EWG)":"EWG","Europe (VGK)":"VGK","Royaume-Uni (EWU)":"EWU","Japon – Nikkei (EWJ)":"EWJ","Hong Kong (EWH)":"EWH","Chine (FXI)":"FXI","Pays émergents (EEM)":"EEM"}],
+["Secteurs (ETF US)",{"Technologie (XLK)":"XLK","Semi-conducteurs (SMH)":"SMH","Finance (XLF)":"XLF","Énergie (XLE)":"XLE","Santé (XLV)":"XLV","Conso. discrétionnaire (XLY)":"XLY","Conso. de base (XLP)":"XLP","Industrie (XLI)":"XLI","Services publics (XLU)":"XLU","Immobilier (XLRE)":"XLRE"}],
+["Matières premières et devises (ETF US)",{"Or (GLD)":"GLD","Argent (SLV)":"SLV","Pétrole WTI (USO)":"USO","Gaz naturel (UNG)":"UNG","Dollar (UUP)":"UUP","Euro (FXE)":"FXE","Yen (FXY)":"FXY"}],
+["Obligations (ETF US)",{"Treasuries 20 ans et plus (TLT)":"TLT","Treasuries 7-10 ans (IEF)":"IEF","Haut rendement (HYG)":"HYG"}],
+["Crypto (ETF US)",{"Bitcoin ETF (IBIT)":"IBIT","Ether ETF (ETHA)":"ETHA"}]],OPT=[],NAME={},AC={};
+(S("gd_act")||"AAPL,NVDA,TSLA,TTE").split(",").forEach(function(s){if(s)AC[s+" (action)"]=s});G.push(["Mes actions US",AC]);
+G.forEach(function(g,gi){var o={};Object.keys(g[1]).forEach(function(k){var v=gi===0?g[1][k]:"F:"+g[1][k];o[k]=v;NAME[v]=k});OPT.push([g[0],o])});
+var PROV=["BTCUSDT","PAXGUSDT","F:SPY","F:QQQ","F:VIXY","F:UUP","F:TLT","F:HYG","F:GLD","F:USO","F:SMH","F:XLK","F:XLF"];function opts(sel){return OPT.map(function(g){return'<optgroup label="'+g[0]+'">'+Object.keys(g[1]).map(function(k){var v=g[1][k];return'<option value="'+v+'"'+(v===sel?" selected":"")+'>'+k.replace(/&/g,"&amp;")+(PROV.indexOf(v)>-1?" · PRO":"")+'</option>'}).join("")+'</optgroup>'}).join("")}
+function symNow(){return S("gd_sym")||"BTCUSDT"}
+function fm(v){return v.toLocaleString("fr-FR",{maximumFractionDigits:v>=100?1:v>=1?2:5})}
+var gs=$("gs");gs.innerHTML=opts(symNow());
+var TFN=["5 min","15 min","30 min","1 h","4 h","Jour","Semaine"],IVB=["5m","15m","30m","1h","4h","1d","1w"],TFM=[5,15,30,60,240,1440,10080].map(function(m){return m*6e4}),FB={},sv=0,OV={e21:1,vol:1},K=10000,R=.01,LY=1,DEF={1:[3],4:[1,3,4,5],6:[0,1,2,3,4,5]},PT=DEF[1].slice(),BD={};
+function ld(s){try{return JSON.parse(S("gd_fb_"+s)||"null")}catch(e){return null}}
+function pad(a,tf){var o=a.slice(-300);while(o.length<260){var f=o[0];o.unshift({t:f.t-TFM[tf],o:f.o,h:f.o,l:f.o,c:f.o})}return o}
+function sig2(ch){var a=ch.cs,n=a.length,r=0,i;for(i=n-14;i<n;i++)r+=a[i].h-a[i].l;r/=14;var d=a[n-1].c-a[n-11].c,s=d>r*1.2?"BUY":d<-r*1.2?"SELL":"RANGE",e=ch.el.querySelector(".sig");e.className="sig "+s;e.textContent=s}
+function spanTxt(t){GC.forEach(function(c){var e=c.el.querySelector(".vn span:nth-child(2)");if(e)e.textContent=t})}
+window.GF=function(s){var y=s.slice(2);FB[y]=FB[y]||ld(y)||[[],[],[],[],[],[],[]];spanTxt("Pression estimée");GC.forEach(function(ch,i){ch.el.querySelector(".lb").innerHTML='<b style="color:var(--tx)">'+NAME[s].replace(/&/g,"&amp;")+'</b> · Finnhub · bougies construites en direct · '+TFN[i]});fq()};
+function fq(){var s=symNow(),key=S("gd_key");if(s.indexOf("F:")!==0){spanTxt("Volume en temps réel");return}
+ if(!key)return;var y=s.slice(2);FB[y]=FB[y]||ld(y)||[[],[],[],[],[],[],[]];
+ fetch("https://finnhub.io/api/v1/quote?symbol="+y+"&token="+key).then(function(r){return r.json()}).then(function(q){if(!q||!q.c)return;var p=q.c,n=Date.now();
+  TFM.forEach(function(ms,i){var a=FB[y][i],t=Math.floor(n/ms)*ms,l=a[a.length-1];if(l&&l.t===t){l.h=Math.max(l.h,p);l.l=Math.min(l.l,p);l.c=p}else a.push({t:t,o:p,h:p,l:p,c:p});if(a.length>300)a.shift()});
+  GC.forEach(function(ch,i){ch.cs=pad(FB[y][i],i);var u=0,d=0;ch.cs.slice(-20).forEach(function(k){var b=Math.abs(k.c-k.o);k.c>=k.o?u+=b:d+=b});ch.bp=u+d>0?100*u/(u+d):50;GV(ch);sig2(ch)});
+  GA();if(n-sv>3e4){sv=n;S("gd_fb_"+y,JSON.stringify(FB[y].map(function(a){return a.slice(-120)})))}}).catch(function(){})}
+var GA0=window.GA;window.GA=function(){GA0();big()};
+document.head.appendChild(el('<style>.pg{display:grid;gap:8px;margin-top:8px}.pg1{grid-template-columns:1fr}.pg4{grid-template-columns:repeat(2,1fr)}.pg6{grid-template-columns:repeat(3,1fr)}.pn{display:flex;flex-direction:column;gap:4px;min-width:0}.cw{position:relative;height:62vh;min-height:300px}.pg4 .cw,.pg6 .cw{height:30vh;min-height:190px}.cw canvas{position:absolute;inset:0;width:100%;height:100%}@media(max-width:760px){.pg4,.pg6{grid-template-columns:1fr}.pg4 .cw,.pg6 .cw{height:38vh}}</style>'));
+var bg=el('<section id="big" hidden><div class="rg"><div class="box" style="grid-column:1/-1"><div class="vc"><select id="bs">'+opts(symNow())+'</select><input id="bx" placeholder="Autre symbole US (ex. NVDA)" style="width:180px"><button type="button" class="bp" id="bxb">OK</button><span id="bt"></span></div><div class="vc" style="margin-top:6px">Graphiques : <button type="button" class="bp" data-l="1">1</button><button type="button" class="bp" data-l="4">4</button><button type="button" class="bp" data-l="6">6</button></div><div class="vc" style="margin-top:6px">'+[["e21","EMA 21"],["s50","SMA 50"],["s200","SMA 200"],["bb","Bollinger"],["ich","Ichimoku"],["vol","Volume"]].map(function(o){return'<label><input type="checkbox" data-o="'+o[0]+'"'+(OV[o[0]]?" checked":"")+'> '+o[1]+'</label>'}).join("")+'</div><div id="pg"></div></div></div></section>');
+document.body.insertBefore(bg,document.querySelector("nav"));
+function A(i){var s=symNow();if(s.indexOf("F:")===0){var f=FB[s.slice(2)];return f&&f[i]&&f[i].length?pad(f[i],i):null}return BD[i]?pad(BD[i],i):null}
+function bload(){var s=symNow();if(s.indexOf("F:")===0)return;if(BD.s!==s)BD={s:s};PT.forEach(function(i){fetch("https://data-api.binance.vision/api/v3/klines?symbol="+s+"&interval="+IVB[i]+"&limit=300").then(function(r){return r.json()}).then(function(d){if(symNow()!==s)return;BD[i]=d.map(function(k){return{t:k[0],o:+k[1],h:+k[2],l:+k[3],c:+k[4],v:+k[5]}});big()}).catch(function(){})})}
+function panels(){var g=$("pg");g.className="pg pg"+LY;g.innerHTML=PT.map(function(t,i){return'<div class="pn"><div class="vc"><select data-p="'+i+'">'+TFN.map(function(n,j){return'<option value="'+j+'"'+(j===t?" selected":"")+'>'+n+'</option>'}).join("")+'</select></div><div class="cw"><canvas></canvas></div></div>'}).join("");
+ g.querySelectorAll("select").forEach(function(s){s.onchange=function(){PT[+s.dataset.p]=+s.value;bload();big()}});bload();big()}
+bg.querySelectorAll("[data-l]").forEach(function(b){b.onclick=function(){LY=+b.dataset.l;PT=DEF[LY].slice();panels()}});
+bg.querySelectorAll("[data-o]").forEach(function(b){b.onchange=function(){OV[b.dataset.o]=b.checked?1:0;big()}});
+$("bs").onchange=function(){gs.value=this.value;$("gb").click();BD={};panels()};
+$("bxb").onclick=function(){var t=$("bx").value.trim().toUpperCase();if(!t)return;var v="F:"+t;NAME[v]=t+" (perso)";[gs,$("bs")].forEach(function(e){if(!Array.prototype.some.call(e.options,function(o){return o.value===v}))e.add(new Option(t+" (perso)",v))});gs.value=v;$("bs").value=v;$("gb").click();panels()};
+function dp(cv,a,N,lab){var dpr=window.devicePixelRatio||1,w=cv.clientWidth,h=cv.clientHeight;if(!w||!h)return;cv.width=w*dpr;cv.height=h*dpr;
+ var x=cv.getContext("2d");x.setTransform(dpr,0,0,dpr,0,0);var s0=a.length-N,ax=N===80?60:48,W=w-ax,vh=OV.vol?h*.16:0,ph=h-vh-4,k,L=[];
+ function sm(i,n){if(i<n-1)return null;var s=0;for(var j=i-n+1;j<=i;j++)s+=a[j].c;return s/n}
+ function T(i,n){var hi=-1e9,lo=1e9;for(var j=Math.max(0,i-n+1);j<=i;j++){hi=Math.max(hi,a[j].h);lo=Math.min(lo,a[j].l)}return(hi+lo)/2}
+ function ser(f){var o=[];for(var q=0;q<N;q++)o.push(f(s0+q));return o}
+ var ea=null;if(OV.e21){var kk=2/22,v0=a[0].c;ea=a.map(function(c){v0=c.c*kk+v0*(1-kk);return v0})}
+ var e21=ea?ser(function(i){return ea[i]}):null,s50=OV.s50?ser(function(i){return sm(i,50)}):null,s200=OV.s200?ser(function(i){return sm(i,200)}):null,bb=null,ic=null;
+ if(OV.bb){bb={u:[],l:[]};bb.m=ser(function(i){var m=sm(i,20),q=0;for(var j=i-19;j<=i;j++)q+=Math.pow(a[j].c-m,2);q=Math.sqrt(q/20);bb.u.push(m+2*q);bb.l.push(m-2*q);return m})}
+ if(OV.ich)ic={t:ser(function(i){return T(i,9)}),k:ser(function(i){return T(i,26)}),a:ser(function(i){return(T(i-26,9)+T(i-26,26))/2}),b:ser(function(i){return T(i-26,52)})};
+ [e21,s50,s200].concat(bb?[bb.u,bb.l]:[],ic?[ic.t,ic.k,ic.a,ic.b]:[]).forEach(function(v){if(v)L.push(v)});
+ var mn=1e9,mx=-1e9;for(k=0;k<N;k++){mn=Math.min(mn,a[s0+k].l);mx=Math.max(mx,a[s0+k].h)}
+ var lo=mn-(mx-mn)*.5,hi=mx+(mx-mn)*.5;L.forEach(function(v){v.forEach(function(q){if(q!=null){q=Math.max(lo,Math.min(hi,q));mn=Math.min(mn,q);mx=Math.max(mx,q)}})});
+ if(mx===mn){mx+=1;mn-=1}
+ var bw=W/N,y=function(v){return 6+(1-(v-mn)/(mx-mn))*(ph-12)},X=function(i){return i*bw+bw/2};
+ x.font=(N===80?11:9)+"px system-ui";x.textBaseline="middle";x.strokeStyle="#16222f";x.lineWidth=1;
+ for(k=0;k<=5;k++){var gv=mn+(mx-mn)*k/5,gy=y(gv);x.beginPath();x.moveTo(0,gy);x.lineTo(W,gy);x.stroke();x.fillStyle="#8ea0b3";x.fillText(fm(gv),W+3,gy)}
+ function ln(v,c,wd,d){x.beginPath();var on=false;v.forEach(function(q,i){if(q==null){on=false;return}on?x.lineTo(X(i),y(q)):x.moveTo(X(i),y(q));on=true});x.strokeStyle=c;x.lineWidth=wd;x.setLineDash(d||[]);x.stroke();x.setLineDash([])}
+ if(bb){x.beginPath();bb.u.forEach(function(q,i){i?x.lineTo(X(i),y(q)):x.moveTo(X(i),y(q))});for(k=N-1;k>=0;k--)x.lineTo(X(k),y(bb.l[k]));x.closePath();x.fillStyle="rgba(168,85,247,.14)";x.fill()}
+ if(ic)for(k=0;k<N-1;k++){x.beginPath();x.moveTo(X(k),y(ic.a[k]));x.lineTo(X(k+1),y(ic.a[k+1]));x.lineTo(X(k+1),y(ic.b[k+1]));x.lineTo(X(k),y(ic.b[k]));x.closePath();x.fillStyle=ic.a[k]>=ic.b[k]?"rgba(67,160,71,.22)":"rgba(229,69,59,.22)";x.fill()}
+ var mv=1;for(k=0;k<N;k++)mv=Math.max(mv,a[s0+k].v||0);
+ for(k=0;k<N;k++){var c=a[s0+k],col=c.c>=c.o?"#2fd16a":"#ff4b4b";x.strokeStyle=col;x.fillStyle=col;x.lineWidth=1;x.beginPath();x.moveTo(X(k),y(c.h));x.lineTo(X(k),y(c.l));x.stroke();var t=y(Math.max(c.o,c.c)),b=y(Math.min(c.o,c.c));x.fillRect(X(k)-bw*.32,t,bw*.64,Math.max(1.5,b-t));
+  if(vh&&c.v){var vv=c.v/mv*vh;x.globalAlpha=.5;x.fillRect(X(k)-bw*.32,h-vv,bw*.64,vv);x.globalAlpha=1}}
+ if(bb){ln(bb.u,"#a855f7",1.2);ln(bb.l,"#a855f7",1.2);ln(bb.m,"#c9a2ff",1,[3,3])}
+ if(e21)ln(e21,"#ffd34d",1.4);if(s50)ln(s50,"#ffb020",1.4);if(s200)ln(s200,"#5aa9ff",1.4);
+ if(ic){ln(ic.t,"#2962ff",1.2);ln(ic.k,"#c62828",1.2)}
+ var P=a[a.length-1].c;x.strokeStyle="#f5b81c";x.setLineDash([4,4]);x.beginPath();x.moveTo(0,y(P));x.lineTo(W,y(P));x.stroke();x.setLineDash([]);x.fillStyle="#f5b81c";x.fillRect(W,y(P)-8,ax,16);x.fillStyle="#000";x.fillText(fm(P),W+3,y(P));
+ x.fillStyle="#e8eef5";x.font="bold 11px system-ui";x.textBaseline="top";x.fillText(lab,6,4)}
+function big(){if(bg.hidden)return;var s=symNow();if(s.indexOf("F:")===0&&!S("gd_key")){$("bt").textContent="Ajoute ta clé Finnhub dans Réglages pour ce marché";return}
+ bg.querySelectorAll(".cw canvas").forEach(function(cv,p){var a=A(PT[p]);if(a)dp(cv,a,LY===1?80:50,(NAME[s]||"")+" · "+TFN[PT[p]])});var a0=A(PT[0]);if(a0)$("bt").textContent=(NAME[s]||"")+" · "+fm(a0[a0.length-1].c)}
+setInterval(function(){if(!bg.hidden)bload()},1e4);
+window.addEventListener("resize",big);
+var nv=document.querySelectorAll("nav a");nv[1].lastChild.textContent="Graphique";
+nv.forEach(function(a){a.addEventListener("click",function(){if(a.getAttribute("href")==="#marches"){document.querySelector(".app").hidden=true;$("reglages").hidden=true;$("plans").hidden=true;bg.hidden=false;panels()}else bg.hidden=true})});
+function atr(a,n){var s=0,l=a.length;for(var i=l-n;i<l;i++){var p=a[i-1]||a[i];s+=Math.max(a[i].h-a[i].l,Math.abs(a[i].h-p.c),Math.abs(a[i].l-p.c))}return s/n}
+function lv(){var a1=GC[3].cs,ad=GC[5].cs,a5=GC[0].cs,n=a1.length,P=a1[n-1].c,A=atr(a1,14)||P*.005,PD=ad[ad.length-2],td=ad[ad.length-1],pv=(PD.h+PD.l+PD.c)/3,m=0,i,sv2=0,vv=0,hh=-1e9,ll=1e9,pc=a1[n-2];
+ for(i=n-21;i<n;i++)m+=a1[i].c;m/=21;a5.slice(-78).forEach(function(c){var w=c.v>0?c.v:1;sv2+=(c.h+c.l+c.c)/3*w;vv+=w});var vw=sv2/vv;a1.slice(-20).forEach(function(c){hh=Math.max(hh,c.h);ll=Math.min(ll,c.l)});
+ return[[pv+.1*A,pv-A,PD.h,pv-.1*A,pv+A,PD.l],[PD.l+.2*A,PD.l-.5*A,pv,PD.h-.2*A,PD.h+.5*A,pv],[vw,vw-.8*A,vw+1.6*A,vw,vw+.8*A,vw-1.6*A],[m,m-1.5*A,hh,m,m+1.5*A,ll],[P,P-1.5*A,P+3*A,P,P+1.5*A,P-3*A],[P,td.l,P+2*(P-td.l),P,td.h,P-2*(td.h-P)],[pc.h,pc.l,pc.h+2*(pc.h-pc.l),pc.l,pc.h,pc.l-2*(pc.h-pc.l)],[P,P-1.5*A,P+4.5*A,P,P+1.5*A,P-4.5*A]]}
+function tx(e,s,t,i){var u=K*R/Math.abs(e-s)||0;return"entrée "+fm(e)+" · stop "+fm(s)+(i===7?" · 1re sortie (50 %) "+fm(e+(t-e)/3)+" · cible "+fm(t):" · objectif "+fm(t))+" · taille "+(u>=100?Math.floor(u):+u.toPrecision(2))}
+function plans(){var P0=window.PLN;if(!P0||!GC[5].cs||GC[5].cs.length<3)return;var L=lv();K=+S("gd_cap")||10000;R=(+S("gd_risk")||1)/100;
+ $("plans").innerHTML='<div class="rg"><div class="box"><h2>Plans de trading professionnels</h2><p class="note">Niveaux calculés automatiquement pour <b>'+(NAME[symNow()]||"").replace(/&/g,"&amp;")+'</b> à partir des bougies actuelles (ATR, veille, VWAP, moyennes). Capital '+K+', risque '+(R*100)+' % par trade ; taille = capital × risque ÷ distance du stop. Niveaux indicatifs, sans garantie ni conseil. L’appli ne passe aucun ordre.</p><button type="button" id="bk" class="bp">← Accueil</button></div>'+P0.map(function(p,i){var l=L[i];return'<div class="box pl"><h2>'+p[0]+'</h2><p><b>Contexte</b> : '+p[1]+'</p><p><b>Entrée</b> : '+p[2]+'</p><p><b>Stop</b> : '+p[3]+'</p><p><b>Sortie</b> : '+p[4]+'</p><p style="color:var(--gold)"><b>Achat</b> : '+tx(l[0],l[1],l[2],i)+'</p><p style="color:var(--gold)"><b>Vente</b> : '+tx(l[3],l[4],l[5],i)+'</p></div>'}).join("")+'</div>';
+ $("bk").onclick=function(){document.querySelector("nav a").click()}}
+var bp=$("bp"),o=bp.onclick;bp.onclick=function(){plans();bg.hidden=true;o()};
+var gb=$("gb");
+gb.parentNode.insertBefore(el('<label>Capital<input id="gcap" type="number" value="'+(S("gd_cap")||10000)+'"></label>'),gb);
+gb.parentNode.insertBefore(el('<label>Risque par trade (%)<input id="grisk" type="number" step="0.1" value="'+(S("gd_risk")||1)+'"></label>'),gb);
+gb.addEventListener("click",function(){S("gd_cap",$("gcap").value);S("gd_risk",$("grisk").value);$("bs").value=gs.value;fq()});
+$("reglages").querySelector(".box").appendChild(el('<button class="bp" id="gbig" type="button" style="margin-top:8px">Ouvrir le grand graphique</button>'));
+$("gbig").onclick=function(){nv[1].click()};
+if(symNow().indexOf("F:")===0)GF(symNow());
+setInterval(fq,6000);
+var BADGE='<span class="pro"><svg viewBox="0 0 24 16"><path d="M1 8C4 2.5 8 1 12 1s8 1.5 11 7c-3 5.5-7 7-11 7S4 13.5 1 8z" fill="none" stroke="#3b9cff" stroke-width="2"/><circle cx="12" cy="8" r="3.5" fill="#3b9cff"/></svg>PRO</span>';
+document.head.appendChild(el('<style>.pro{position:absolute;top:3px;right:6px;display:flex;align-items:center;gap:3px;color:#3b9cff;font:700 9px system-ui;letter-spacing:.5px;pointer-events:none;z-index:3}.pro svg{width:14px;height:10px}</style>'));
+function updPro(){var on=PROV.indexOf(symNow())>-1;document.querySelectorAll(".charts .cv,#pg .cw").forEach(function(c){var b=c.querySelector(".pro");if(on&&!b)c.appendChild(el(BADGE));else if(!on&&b)b.remove()})}
+setInterval(updPro,1000);updPro();
+var PROM=["S&P 500","Or","Bitcoin","WTI · USO","Nasdaq · QQQ","VIX · VIXY"];
+function badgeRows(){$("mk").querySelectorAll("tr").forEach(function(r){var td=r.firstChild;if(td&&td.firstChild&&PROM.indexOf(td.firstChild.textContent)>-1&&!td.querySelector(".pro")){var b=el(BADGE);b.style.cssText="position:static;display:inline-flex;margin-left:6px;vertical-align:middle";td.appendChild(b)}})}
+new MutationObserver(badgeRows).observe($("mk"),{childList:true});badgeRows();
+bg.querySelector(".box").appendChild(el('<p class="note" style="display:flex;align-items:center;gap:4px">'+BADGE.replace('class="pro"','class="pro" style="position:static"')+' = marché que les professionnels regardent en priorité</p>'));
+var MAPN={"S&P 500":"F:SPY","Or":"PAXGUSDT","Bitcoin":"BTCUSDT","WTI · USO":"F:USO","CAC 40 · EWQ":"F:EWQ","Nasdaq · QQQ":"F:QQQ","VIX · VIXY":"F:VIXY","Nikkei · EWJ":"F:EWJ","Hang Seng · EWH":"F:EWH"};
+function openI(v){if(!v)return;gs.value=v;if(gs.value!==v)return;$("gb").click();$("bs").value=v;BD={};nv[1].click()}
+$("mk").addEventListener("click",function(e){var r=e.target.closest("tr");if(!r||!r.firstChild||!r.firstChild.firstChild)return;openI(MAPN[r.firstChild.firstChild.textContent])});
+$("act").addEventListener("click",function(e){var r=e.target.closest("tr");if(!r)return;var t=r.firstChild.textContent.trim();if(/^[A-Z.]+$/.test(t))openI("F:"+t)});
+$("charts").addEventListener("click",function(e){var c=e.target.closest(".ch");if(!c)return;LY=1;PT=[Array.prototype.indexOf.call($("charts").children,c)];nv[1].click()});
+document.head.appendChild(el('<style>#mk tr,#act tr,.ch{cursor:pointer}</style>'));
+})();
+</script>
+<script>
+(function(){
+var $=function(i){return document.getElementById(i)},H=[],LV=null,zs=[[15,"Calme"],[20,"Normal"],[25,"Peur qui monte"],[30,"Peur forte"],[40,"Très forte"],[1e9,"Panique"]];
+function zone(v){for(var i=0;i<zs.length;i++)if(v<zs[i][0])return zs[i][1]}
+function cb(){fetch("https://cdn.cboe.com/api/global/delayed_quotes/quotes/_VIX.json").then(function(r){return r.json()}).then(function(j){var d=j.data||j,p=+(d.current_price||d.last_sale_price||d.close);if(!p)return;LV=p;H.push(p);if(H.length>10)H.shift();upd()}).catch(function(){})}
+function upd(){var th=+$("vs").value,mk=window.MK&&MK[6][1],a=$("va"),vv=$("vv");
+ if(LV){var s=LV.toFixed(1).replace(".",",");vv.textContent=s+" · "+zone(LV)+" (retardé 15 min)";vv.style.color=LV<20?"var(--gr)":LV<25?"var(--or)":"var(--rd)";$("vm").style.display="";$("vm").style.left=Math.min(100,Math.max(0,(LV-10)/35*100))+"%"}
+ else{vv.textContent="VIX indisponible (VIXY ci-dessous)"}
+ var hi=LV&&LV>=th,fast=(H.length>5&&LV-H[H.length-6]>=2)||(mk!=null&&mk>=5);
+ if(hi||fast){a.hidden=false;a.textContent=hi?"ATTENTION VIX "+LV.toFixed(1).replace(".",",")+" : la peur monte":"ATTENTION : le VIX monte vite (VIXY +"+mk.toFixed(1).replace(".",",")+" %)"}else a.hidden=true}
+cb();setInterval(cb,6e4);setInterval(upd,5e3);
+})();
+</script>
+</body>
+</html>
